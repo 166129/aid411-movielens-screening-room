@@ -2,6 +2,12 @@
 
 A Streamlit dashboard for the AID 411 MovieLens 10M recommendation project. It reads the PySpark notebook’s CSV outputs and displays four ranked lists for the same viewer.
 
+## Team and submission
+
+Mahmoud Amr, Nour Ezz, Omar Momtaz, Marwan Moussa, and Amer Mohamed.
+
+[Print-ready report](submission/AID411%20Final%20Report.pdf) · [Editable report](submission/AID411%20Final%20Report.docx) · [Presentation](submission/AID411%20Presentation.pptx)
+
 ## Reproduce the Spark results
 
 Open `MovieLens_10M_Recommender.ipynb` in Jupyter or Google Colab with Python 3.9–3.12 and Java 17. Run the dependency cell if needed, then run the notebook in order. The full run downloads the official MovieLens archive, builds the Parquet tables, trains the four models, and writes the dashboard CSVs to `movielens_work/outputs/csv`. The notebook also documents the Windows Hadoop prerequisites and the optional smoke run.

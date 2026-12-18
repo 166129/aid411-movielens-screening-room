@@ -3,5 +3,8 @@ __pycache__/
 .streamlit/secrets.toml
 dashboard_data/
 movielens_work/
-submission/
+submission/*
+!submission/AID411 Final Report.docx
+!submission/AID411 Final Report.pdf
+!submission/AID411 Presentation.pptx
 .submission-build/
